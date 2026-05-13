@@ -71,133 +71,133 @@ This screenshot shows the three EC2 instances used in the project: firewall/VPN 
 ### 2. VPN Required To Access Application
 When VPN is disconnected, the internal application is not accessible. This ensures the system is protected behind a secure network.
 
-![VPN Disconnected](02-vpn-disconnected.png)
+![VPN Disconnected](screenshots/02-vpn-disconnected.png)
 
 ---
 
 ### 3. VPN Connected Successfully
 After connecting using OpenVPN, the internal private application becomes accessible.
 
-![VPN Connected](03-vpn-connected.png)
+![VPN Connected](screenshots/03-vpn-connected.png)
 
 ---
 
 ### 4. DevOps Project Homepage
 This is the main landing page where users can choose signup or login.
 
-![Homepage](04-homepage.png)
+![Homepage](screenshots/04-homepage.png)
 
 ---
 
 ### 5. Login Page
 Users authenticate using credentials stored in MySQL database.
 
-![Login Page](05-login-page.png)
+![Login Page](screenshots/05-login-page.png)
 
 ---
 
 ### 6. Signup Page
 New users register using username, email and password.
 
-![Signup Page](06-signup-page.png)
+![Signup Page](screenshots/06-signup-page.png)
 
 ---
 
 ### 7. Signup Success
 Successful user registration confirmation.
 
-![Signup Success](07-signup-success.png)
+![Signup Success](screenshots/07-signup-success.png)
 
 ---
 
 ### 8. Upload Page
 This page allows users to upload files that will be routed by Jenkins.
 
-![Upload Page](08-upload-page.png)
+![Upload Page](screenshots/08-upload-page.png)
 
 ---
 
 ### 9. File Selected for Upload
 This screenshot shows a file selected in the upload form before pressing the upload button.
 
-![File Selected](09-file-selected.png)
+![File Selected](screenshots/09-file-selected.png)
 
 ---
 
 ### 10. Upload Success
 This screenshot confirms successful file upload through the application.
 
-![Upload Success](10-upload-success.png)
+![Upload Success](screenshots/10-upload-success.png)
 
 ---
 
 ### 11. Amazon S3 Bucket Objects
 This screenshot shows uploaded files stored in the S3 bucket.
 
-![S3 Bucket](11-s3-bucket.png)
+![S3 Bucket](screenshots/11-s3-bucket.png)
 
 ---
 
 ### 12. GitHub Repository Upload
 This screenshot shows code files pushed to the GitHub repository by the Jenkins pipeline.
 
-![GitHub Upload](12-github-code-upload.png)
+![GitHub Upload](screenshots/12-github-code-upload.png)
 
 ---
 
 ### 13. Jenkins Pipeline
 This screenshot shows the Jenkins pipeline job used to route uploaded files.
 
-![Jenkins Pipeline](13-jenkins-pipeline.png)
+![Jenkins Pipeline](screenshots/13-jenkins-pipeline.png)
 
 ---
 
 ### 14. Prometheus Targets
 This screenshot confirms Prometheus is successfully scraping its targets.
 
-![Prometheus Targets](14-prometheus-targets.png)
+![Prometheus Targets](screenshots/14-prometheus-targets.png)
 
 ---
 
 ### 15. Grafana Dashboard
 This screenshot shows the Grafana dashboard for CPU, RAM, disk, and load monitoring.
 
-![Grafana Dashboard](15-grafana-dashboard.png)
+![Grafana Dashboard](screenshots/15-grafana-dashboard.png)
 
 ---
 
 ### 16. CloudWatch Alarms
 This screenshot shows the CloudWatch alarms used for CPU utilization, Jenkins health, and SQS queue backlog.
 
-![CloudWatch Alarms](16-cloudwatch-alarms.png)
+![CloudWatch Alarms](screenshots/16-cloudwatch-alarms.png)
 
 ---
 
 ### 17. CPU Alert Email
 This screenshot shows the SNS email notification triggered by the CPU utilization alarm.
 
-![CPU Email Alert](17-cpu-email-alert.png)
+![CPU Email Alert](screenshots/17-cpu-email-alert.png)
 
 ---
 
 ### 18. Jenkins Alert Email
 This screenshot shows the SNS email notification triggered when Jenkins service went down.
 
-![Jenkins Email Alert](18-jenkins-email-alert.png)
+![Jenkins Email Alert](screenshots/18-jenkins-email-alert.png)
 
 ---
 
 ### 19. SQS Alert Email
 This screenshot shows the SNS email notification triggered by SQS queue backlog.
 
-![SQS Email Alert](19-sqs-email-alert.png)
+![SQS Email Alert](screenshots/19-sqs-email-alert.png)
 
 ---
 
 ### 20. SQS Queue Metric Graph
 This screenshot shows the CloudWatch metric graph for `ApproximateNumberOfMessagesVisible`.
 
-![SQS Metric Graph](20-sqs-metric-graph.png)
+![SQS Metric Graph](screenshots/20-sqs-metric-graph.png)
 
 ---
 
